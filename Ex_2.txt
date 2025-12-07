@@ -1,0 +1,52 @@
+   62  mkdir historia.txt
+   63  mkdir historia/ cwiczenie_1
+   64  cd /historia
+   65  cd /etc
+   66  cd ..
+   67  cd /historia
+   68  historia
+   69  ls -l
+   70  mkdir test_katalog
+   71  cd~
+   72  cd ~
+   73  mkdir test_katalog
+   74  mkdir -p katalog1/katalog2/katalog3
+   75  ls -katalog
+   76  /test_katalog
+   77  cd "test_katalog"
+   78  mkdir -p katolog1/katalog2/katalog3
+   79  ls
+   80  mkdir katalog1/katalog2/katalog3
+   81  mkdir katalog1 katalog2 katalog3
+   82  ls
+   83  rm -r katalog1
+   84  ls
+   85  cd ~
+   86  mkdir Moje Katalogi
+   87  touch Ex_2
+   88  cd test_katalog
+   89  ls
+   90  mv katalog1  /home/
+   91  mv katalog1  /Home/
+   92  mv -r katalog1 /Home/
+   93  mv --help
+   94  cp -r katalog1 /sciezka/do/katalogu/Home
+   95  rm -r test_katalog
+   96  c !
+   97  c ~
+   98  cd ~
+   99  rm -r test_katalog
+  100  rm -r katalog1
+  101  mkdir test_katalog
+  102  cd test_katalog
+  103  mkdir katalog1 katalog2 katalog3
+  104  cp -r katalog1 /Home/
+  105  cp -r katalog1 /home
+  106  cp -r katalog1 /sciezka/do/home
+  107  katalog1 /home/kacper
+  108  cp -r /home/kacper
+  109  cp -r katalog1  /home/kacper
+  110  rm -r katalog2
+  111  history
+  112  cd ~
+  113  history | sed -n '62,$p' > ex_2.txt
